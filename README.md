@@ -146,8 +146,9 @@ This project is for educational and portfolio purposes. Foodpanda is a trademark
 
 ## 👤 Author
 
-**Muhammad Usman**
+**Hammad Saleem**
 
 ---
 
 *Built with Flutter & ❤️*
+
